@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 423"
+  short_description: "白圆线稿：把照片裁成圆形呼应与单线涂鸦交织的生活画面"
+  default_prompt: "Use $xxd-panel-423 to turn my photo into White Circle Doodles artwork."

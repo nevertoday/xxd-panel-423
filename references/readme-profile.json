@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 423｜Cutout Doodle Poster: turns a photo into a vertical diptych with the original photographic scene above and a warm-white editorial design below. The lower half isolates a precise vertical crop of the main subject and places it within enlarged geometric circles, with the subject's colors carried into soft pastel accents. Hairline frames and free doodle lines cross the crop edge, joining the photograph to the page; a central-axis arrangement, diagonal counterweight and circles bleeding off the edge keep the layout asymmetrical. Large black title lettering overlaps a pale slender display word, with a small exhibition caption at lower right; the title names a visible object, action or place. The open areas stay clear. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-423 or asks for a photo-crop, single-line doodle and relaxed lifestyle editorial poster from a photo.",
+  "short_description": "白圆线稿：把照片裁成圆形呼应与单线涂鸦交织的生活画面",
+  "zh-CN": {
+    "name": "白圆线稿",
+    "tagline": "上半保留照片，下半把主体裁切、圆形与单线涂鸦编成生活海报。",
+    "look": "上半保留原照片的真实摄影风貌。下半铺暖白底，把照片里的核心主体精准裁成一块竖向矩形，并用放大的几何圆概括主体外轮廓；细黑线框和自由涂鸦越过裁切边，和照片在边界处咬合。颜色取自照片，以柔淡粉彩点缀，图文占据下半画面的大部分，中轴布局由出血的大圆和对角元素取得不对称平衡，空白处保持干净。最大的黑色标题叠着一个淡彩细高字，右下角有一行小字展签注释，标题说的是照片里的具体物件、动作或地点。",
+    "traits": [
+      "竖向摄影裁切",
+      "放大几何圆",
+      "极细单线涂鸦",
+      "暖白与柔淡粉彩",
+      "叠压标题与展签小字"
+    ],
+    "good": [
+      "主体醒目的静物：花瓶、陶器、饮品或水果",
+      "轮廓清晰的单个主体：一只猫、一个人或一辆自行车",
+      "有明确地点特征的街巷、海边或庭院照片"
+    ],
+    "poor": [
+      "主体很多、难以选出核心的拥挤场景",
+      "依赖完整背景或全景细节才能读懂的照片",
+      "要求空白处加满装饰或标题写感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "White Circle Doodles",
+    "tagline": "Keeps the photo above and turns its subject into a crop, circles and fine doodle lines below.",
+    "look": "The upper half retains the photograph's true photographic look. Below, a warm-white ground holds a precise vertical crop of the core subject, with enlarged geometric circles echoing its outer contour. Hairline frames and free doodle lines run beyond the crop edge, where they meet the photograph; hues come from the photo, with soft pastel accents. Image and type fill most of the lower half, balanced around a central axis by circles bleeding off the page and diagonal elements, while empty areas stay clear. The largest black title overlaps a pale, slender display word, with a small exhibition caption at lower right; the title names a specific object, action or place in the photo.",
+    "traits": [
+      "Vertical photo crop",
+      "Enlarged geometric circles",
+      "Fine single-line doodles",
+      "Warm white and soft pastels",
+      "Overlapping title and caption"
+    ],
+    "good": [
+      "Still life with a clear subject, such as a vase, pottery, a drink or fruit",
+      "A single subject with a readable outline, such as a cat, person or bicycle",
+      "A street, seaside or courtyard photo with a distinct sense of place"
+    ],
+    "poor": [
+      "Crowded scenes with no clear central subject",
+      "Photos that depend on keeping a full background or panoramic detail",
+      "Requests to fill empty space with decoration or use a reflective title"
+    ]
+  },
+  "ja": {
+    "name": "白地の円線画",
+    "tagline": "上部に写真を残し、下部では主体を切り取り、円と細い落書き線で組み立てます。",
+    "look": "上半分には写真本来の写実的な姿が残ります。下半分は暖かな白地に、中心となる被写体を縦長の矩形に精密に切り取り、その輪郭を大きな幾何学的な円で捉えます。細い線の枠と自由な落書き線は切り抜きの端を越えて伸び、写真との境目でつながります。色は写真から取り、淡いパステルを添えます。下半分の大部分を画像と文字が占め、中央軸を基準に、端からはみ出す円と斜めの要素で非対称なバランスを作り、余白はすっきり保ちます。最も大きな黒いタイトルには淡色の細長い文字が重なり、右下に小さな展示ラベル風の注記を置きます。タイトルは写真にある具体的な物、動作、場所を示します。",
+    "traits": [
+      "縦長の写真切り抜き",
+      "大きな幾何学的な円",
+      "細い一筆の落書き線",
+      "暖白色と淡いパステル",
+      "重なるタイトルと注記"
+    ],
+    "good": [
+      "花瓶、陶器、飲み物、果物など主役が明確な静物",
+      "猫、人、自転車など輪郭の分かりやすい単体",
+      "場所の特徴が伝わる路地、海辺、中庭の写真"
+    ],
+    "poor": [
+      "中心となる被写体を選びにくい混雑した場面",
+      "背景全体や広い景色を残さないと伝わらない写真",
+      "余白を装飾で埋めたい、感想をタイトルにしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "흰바탕 원형 낙서",
+    "tagline": "위쪽에는 사진을 남기고 아래쪽에는 주체의 크롭과 원, 가는 낙서선을 엮습니다.",
+    "look": "위쪽 절반에는 사진의 사실적인 모습이 그대로 남습니다. 아래쪽은 따뜻한 흰 바탕에 핵심 주체를 세로 직사각형으로 정밀하게 잘라 놓고, 바깥 윤곽을 크게 확대한 기하학적 원으로 표현합니다. 가는 선 프레임과 자유로운 낙서선은 크롭 경계를 넘어 사진과 맞물립니다. 색은 사진에서 가져오고 부드러운 파스텔을 더합니다. 아래쪽 대부분을 이미지와 글자가 채우며, 중심축을 기준으로 화면 밖으로 번지는 원과 대각선 요소가 비대칭 균형을 만들고 빈 곳은 깨끗하게 둡니다. 가장 큰 검은 제목에는 옅은 색의 가늘고 긴 글자가 겹치고, 오른쪽 아래에는 작은 전시 라벨식 설명이 놓입니다. 제목은 사진 속 구체적인 사물이나 행동, 장소를 가리킵니다.",
+    "traits": [
+      "세로 사진 크롭",
+      "확대한 기하학적 원",
+      "가는 한 줄 낙서",
+      "따뜻한 흰색과 연한 파스텔",
+      "겹친 제목과 작은 설명"
+    ],
+    "good": [
+      "꽃병, 도자기, 음료, 과일처럼 주제가 분명한 정물",
+      "고양이, 사람, 자전거처럼 윤곽이 또렷한 단일 주체",
+      "장소의 특징이 드러나는 골목, 해변, 안뜰 사진"
+    ],
+    "poor": [
+      "중심 주체를 고르기 어려운 복잡한 장면",
+      "배경 전체나 넓은 풍경을 보존해야 이해되는 사진",
+      "여백을 장식으로 채우거나 감상을 제목에 담으려는 요청"
+    ]
+  },
+  "ar": {
+    "name": "دوائر وخطوط بيضاء",
+    "tagline": "يبقي الصورة في الأعلى، ويجمع العنصر في الأسفل مع قصّة رأسية ودوائر وخطوط حرة دقيقة.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الحقيقي للصورة. وفي الأسفل، تُعرض على أرضية بيضاء دافئة قصّة رأسية دقيقة للعنصر الأساسي، ويُختزل محيطه إلى دوائر هندسية مكبّرة. تمتد إطارات رفيعة وخطوط حرة مرسومة خارج حدود القصّة لتلتقي بالصورة عند الحافة. تُستمد الألوان من الصورة مع لمسات باستيل هادئة. تشغل الصورة والكتابة معظم النصف السفلي، ويوازن المحور المركزي بين الدوائر المتجاوزة للحافة والعناصر القطرية، فيما تبقى المساحات الفارغة نظيفة. يتداخل العنوان الأسود الأكبر مع كلمة رفيعة بلون باهت، وتظهر عبارة صغيرة شبيهة ببطاقة معرض في أسفل اليمين؛ ويسمّي العنوان شيئاً محدداً أو فعلاً أو مكاناً في الصورة.",
+    "traits": [
+      "قصّة رأسية للصورة",
+      "دوائر هندسية مكبّرة",
+      "خطوط حرة دقيقة",
+      "أبيض دافئ وباستيل هادئ",
+      "عنوان متداخل وتعليق صغير"
+    ],
+    "good": [
+      "لقطة طبيعة صامتة ذات عنصر واضح، مثل مزهرية أو خزف أو شراب أو فاكهة",
+      "عنصر منفرد ذو محيط واضح، مثل قطة أو شخص أو دراجة",
+      "صورة زقاق أو شاطئ أو فناء تُظهر ملامح المكان"
+    ],
+    "poor": [
+      "مشاهد مزدحمة يصعب فيها تحديد العنصر الأساسي",
+      "صور يتوقف فهمها على إبقاء الخلفية كاملة أو تفاصيل المشهد الواسع",
+      "طلبات ملء الفراغات بالزخارف أو كتابة عنوان تأملي"
+    ]
+  }
+}
